@@ -1,0 +1,26 @@
+/* 链接标记样式 */
+a.link-marker-highlight {
+  color: var(--link-marker-color, #4285F4) !important;
+  text-decoration: underline !important;
+  text-decoration-color: var(--link-marker-color, #4285F4) !important;
+  text-decoration-thickness: 2px !important;
+  position: relative;
+}
+
+/* 确保高亮样式不会被其他CSS覆盖 */
+a.link-marker-highlight:hover {
+  text-decoration-thickness: 3px !important;
+  opacity: 0.9;
+}
+
+/* 为不同的伪类和状态增强可见性 */
+a.link-marker-highlight:visited {
+  color: var(--link-marker-color, #4285F4) !important;
+  opacity: 0.8;
+}
+
+a.link-marker-highlight:active {
+  color: var(--link-marker-color, #4285F4) !important;
+  opacity: 0.7;
+}
+
